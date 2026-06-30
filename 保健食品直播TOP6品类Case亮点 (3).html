@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>保健食品直播链路TOP6品类头部直播间Case亮点</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;background:#F5F7FA;color:#333;line-height:1.6}
+.container{max-width:1200px;margin:0 auto;padding:24px 16px}
+.header{background:linear-gradient(135deg,#296BEF 0%,#5B8DEF 100%);color:white;padding:32px;border-radius:12px;margin-bottom:24px}
+.header h1{font-size:24px;font-weight:700;margin-bottom:8px}
+.header .subtitle{font-size:14px;opacity:0.85}
+.case-card{background:white;border-radius:12px;padding:24px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,0.06);border-left:5px solid #296BEF}
+.case-card.highlight{border-left-color:#76C84D}
+.case-card.new-entry{border-left-color:#FFAE19}
+.case-title{display:flex;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.case-title .cat-tag{display:inline-block;padding:4px 12px;border-radius:6px;font-size:13px;font-weight:700;color:white}
+.case-title h2{font-size:20px;font-weight:700;color:#1a1a1a}
+.kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
+.kpi-item{text-align:center;padding:12px 8px;background:#F8FAFF;border-radius:8px}
+.kpi-item .val{font-size:20px;font-weight:700;color:#296BEF}
+.kpi-item .lbl{font-size:11px;color:#888;margin-top:2px}
+.kpi-item .cmp{font-size:10px;margin-top:2px}
+.highlight-box{background:#F0FFF4;border:1px solid #76C84D;border-radius:8px;padding:14px 18px;margin-top:12px}
+.highlight-box .title{font-weight:700;color:#2D8A4E;margin-bottom:6px;font-size:14px}
+.highlight-box ul{list-style:none;padding:0}
+.highlight-box ul li{padding:3px 0;font-size:13px;color:#333}
+.highlight-box ul li::before{content:'★';color:#FFAE19;margin-right:6px}
+.peak-box{background:linear-gradient(135deg,#FFF5F5,#FFF0E6);border:1px solid #FF6D5E;border-radius:10px;padding:16px 20px;margin-bottom:12px}
+.peak-box .p-title{font-weight:700;color:#DC2626;font-size:15px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.peak-box .p-title .fire{font-size:18px}
+.peak-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.peak-item{text-align:center;padding:10px 6px;background:white;border-radius:8px;border:1px solid #FED7AA}
+.peak-item .p-val{font-size:18px;font-weight:700;color:#DC2626}
+.peak-item .p-lbl{font-size:10px;color:#888;margin-top:2px}
+.peak-item .p-sub{font-size:9px;color:#aaa;margin-top:1px}
+.peak-item .p-up{font-size:11px;color:#FF6D5E;font-weight:700;margin-top:2px}
+.surge-badge{display:inline-block;padding:4px 12px;border-radius:14px;font-size:13px;font-weight:700;background:linear-gradient(135deg,#FF6D5E,#FFAE19);color:white}
+.bench-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+.bench-item{padding:10px;background:#FFF8F6;border-radius:6px;font-size:12px;text-align:center}
+.bench-item .b-val{font-size:16px;font-weight:700}
+.bench-item .b-lbl{color:#888;font-size:11px}
+.detail-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.detail-box{padding:12px;background:#F8FAFF;border-radius:6px;font-size:12px}
+.detail-box .d-title{font-weight:700;color:#296BEF;margin-bottom:4px;font-size:13px}
+.funnel-bar{height:24px;border-radius:4px;margin:4px 0;display:flex;align-items:center;padding-left:8px;font-size:11px;color:white;font-weight:600}
+.section-intro{background:white;border-radius:12px;padding:20px 24px;margin-bottom:20px;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+.section-intro h2{font-size:18px;font-weight:700;color:#1a1a1a;margin-bottom:8px}
+.trend-chart{width:100%;height:200px;margin-top:8px}
+.smart-bar{display:flex;align-items:center;gap:8px;margin:4px 0;font-size:12px}
+.smart-bar .bar{height:16px;border-radius:3px;min-width:2px}
+.infra-tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:600;margin:2px}
+.infra-good{background:#F0FFF4;color:#2D8A4E}
+.infra-warn{background:#FFF8E6;color:#B8860B}
+.infra-bad{background:#FFF0F0;color:#FF6D5E}
+.nonwx-item{padding:6px 10px;background:#FFF8F6;border-radius:6px;margin:4px 0;font-size:12px;display:flex;justify-content:space-between;align-items:center}
+.desensitize-note{background:#FFF8E6;border:1px solid #FFAE19;border-radius:6px;padding:8px 12px;font-size:11px;color:#B8860B;margin-bottom:12px}
+@media(max-width:768px){.kpi-grid{grid-template-columns:repeat(3,1fr)}.bench-row{grid-template-columns:repeat(2,1fr)}.detail-row{grid-template-columns:1fr}.peak-grid{grid-template-columns:repeat(2,1fr)}}</style>
+<script src="https://unpkg.com/echarts@5.4.3/dist/echarts.min.js"></script>
+</head>
+<body>
+<div class="container">
+<div class="header">
+    <h1>保健食品直播链路 TOP6品类头部直播间 Case亮点</h1>
+    <div class="subtitle">数据周期：近30天 | 排除营养素补充剂 | 消耗口径：日耗(万/日) | 消耗数据已脱敏为区间 | 峰值冲量能力=历史峰值+20%</div>
+</div>
+
+<div class="desensitize-note">
+    ⚠️ 消耗数据已脱敏处理：日耗用区间表示（如"5~10万/日"），峰值数据用细粒度区间（如"15~18万"）突出冲量弹性。效率指标（ROI/CTR/CVR/CPM）保留真实值用于对比分析。冲量能力=历史峰值日耗×1.2，代表大促可冲击量级。
+</div>
+
+<div class="section-intro">
+    <h2>大盘基准（保健食品直播全量）</h2>
+    <div class="bench-row">
+        <div class="bench-item"><div class="b-val" style="color:#296BEF">1.17</div><div class="b-lbl">ROI</div></div>
+        <div class="bench-item"><div class="b-val" style="color:#296BEF">3.00%</div><div class="b-lbl">CTR</div></div>
+        <div class="bench-item"><div class="b-val" style="color:#296BEF">6.46%</div><div class="b-lbl">CVR</div></div>
+        <div class="bench-item"><div class="b-val" style="color:#296BEF">90.79</div><div class="b-lbl">CPM</div></div>
+    </div>
+</div>
+
+<div class="case-card new-entry">
+    <div class="case-title">
+        <span class="cat-tag" style="background:#FF6D5E">减肥</span>
+        <h2>葵花药业品牌自营店</h2>
+        <span style="font-size:12px;color:#888">ID: 266214836</span>
+        <span style="background:#FFF8E6;color:#FFAE19;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">NEW入局</span>
+    </div>
+    
+    
+<div class="peak-box">
+    <div class="p-title"><span class="fire">🔥</span> 峰值冲量能力 </div>
+    <div class="peak-grid">
+        <div class="peak-item">
+            <div class="p-val">15~18万</div>
+            <div class="p-lbl">历史峰值日耗</div>
+            <div class="p-sub">06/08</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">18~20万</div>
+            <div class="p-lbl">冲量能力(峰值+20%)</div>
+            <div class="p-up">↑ 大促可冲量级</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">5~10万/日</div>
+            <div class="p-lbl">日常日耗</div>
+            <div class="p-sub">近30天日均</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">1.8x</div>
+            <div class="p-lbl">峰值/日常倍数</div>
+            <div class="p-sub">冲量弹性</div>
+        </div>
+    </div>
+</div>
+    
+    <div class="kpi-grid">
+        <div class="kpi-item"><div class="val">5~10万/日</div><div class="lbl">日耗(万/日)</div><div class="cmp">上期 — <span style="color:#FFAE19;font-weight:700">NEW</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#3E79F0">1.21</div><div class="lbl">ROI (良好)</div><div class="cmp">—</div></div>
+        <div class="kpi-item"><div class="val" style="color:#76C84D">8.2%</div><div class="lbl">CVR (优秀)</div><div class="cmp"><span style="color:#76C84D">优于大盘28%</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#76C84D">2.6%</div><div class="lbl">CTR (优秀)</div><div class="cmp"><span style="color:#FF6D5E">低于大盘13%</span></div></div>
+        <div class="kpi-item"><div class="val">5~10万/日</div><div class="lbl">GMV(万/日)</div><div class="cmp">5~10万/日</div></div>
+    </div>
+    
+    <!-- 消耗趋势（相对值） -->
+    <div class="detail-box" style="margin-bottom:12px">
+        <div class="d-title">日耗趋势（近30天，相对日均=100%）</div>
+        <div id="chart_266214836" class="trend-chart"></div>
+    </div>
+    
+    <div class="kpi-grid" style="grid-template-columns:repeat(6,1fr)">
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥76</div><div class="lbl">CPM</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥49</div><div class="lbl">CPA</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥59</div><div class="lbl">客单价</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">22</div><div class="lbl">账户数</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">26489</div><div class="lbl">唯一性ID</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px;color:#76C84D">60%</div><div class="lbl">创意重复度</div></div>
+    </div>
+    
+    <div class="detail-row">
+        <div class="detail-box">
+            <div class="d-title">直播漏斗</div>
+            <div class="funnel-bar" style="width:10.96403753778722%;background:linear-gradient(90deg,#3E79F0,#5B8DEF)">进播率 1.6%</div>
+            <div class="funnel-bar" style="width:82.86946975643608%;background:linear-gradient(90deg,#76C84D,#8FD960)">商品点击率 66.3%</div>
+            <div class="funnel-bar" style="width:57.37956407290849%;background:linear-gradient(90deg,#FFAE19,#FFC44D)">下单率 14.3%</div>
+            <div class="d-title" style="margin-top:8px">核心商品</div>
+            <div style="font-size:12px;color:#555;margin-bottom:2px">中老年人专属 | 葵花药业 左旋肉碱胶囊</div>
+            <div style="font-size:12px;color:#888">客单价: ¥59</div>
+        </div>
+        <div class="detail-box">
+            <div class="d-title">智投基建</div>
+            <div class="smart-bar">
+                <span>智投渗透率: <strong style="color:#76C84D">84%</strong></span>
+                <div style="flex:1;height:12px;background:#F0F0F0;border-radius:6px;overflow:hidden">
+                    <div style="width:83.64690025267046%;height:100%;background:#76C84D;border-radius:6px"></div>
+                </div>
+            </div>
+            <div style="font-size:11px;color:#555;padding:2px 0">• 3002 (单链路智投): 5~10万/日 ROI1.21</div><div style="font-size:11px;color:#555;padding:2px 0">• 0 (非智投广告): 1~3万/日 ROI1.23</div>
+            <div class="d-title" style="margin-top:8px">基建诊断</div>
+            <span class="infra-tag infra-good">创意重复度健康</span><span class="infra-tag infra-bad">DCID/TID不足</span><span class="infra-tag infra-good">智投深度渗透</span><span class="infra-tag infra-good">多账户并行</span>
+            <div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 深度使用智投（单链路/短直双开），自动化投放成熟</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 创意重复度健康，素材差异化做得好</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 22个账户并行投放，基建规模充足</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 非微信版位有拿量，版位拓展意识强</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 智投+ROI双优，闭环投放效率高</div>
+        </div>
+    </div>
+    
+    <!-- 非微信版位 -->
+    <div class="detail-box" style="margin-top:12px">
+        <div class="d-title">非微信版位拿量 </div>
+        <div class="nonwx-item"><span>腾讯新闻: 5~10万 ROI1.17 CTR2.0%</span></div><div class="nonwx-item"><span>微视: 1~5万 ROI1.08 CTR2.4%</span></div><div class="nonwx-item"><span>腾讯视频: <1万 ROI1.12 CTR4.7%</span></div>
+        <div style="font-size:11px;color:#76C84D;margin-top:4px">非微信版位日耗 <1万/日，多版位拓展能力强</div>
+    </div>
+    
+    <div class="highlight-box">
+        <div class="title">Case亮点</div>
+        <ul><li>ROI 1.21，<span style="color:#999">持平</span></li><li>CVR 8.2% 优秀，<span style="color:#76C84D">优于大盘28%</span></li><li>商品点击率 66.3%，<span style="color:#76C84D">优于大盘175%</span></li><li>下单率 14.3%，<span style="color:#999">持平</span></li><li>GMV 5~10万/日</li><li>创意重复度 60% 健康</li><li>历史峰值日耗达日均1.8倍，冲量弹性强</li><li>智投渗透率 84%，深度使用智投</li><li>非微信版位拿量 <1万/日，多版位拓展</li></ul>
+    </div>
+</div>
+
+<div class="case-card highlight">
+    <div class="case-title">
+        <span class="cat-tag" style="background:#3E79F0">辅助降血脂</span>
+        <h2>汤臣倍健官方甄选</h2>
+        <span style="font-size:12px;color:#888">ID: 258713316</span>
+        
+    </div>
+    
+    
+<div class="peak-box">
+    <div class="p-title"><span class="fire">🔥</span> 峰值冲量能力 </div>
+    <div class="peak-grid">
+        <div class="peak-item">
+            <div class="p-val">10~12万</div>
+            <div class="p-lbl">历史峰值日耗</div>
+            <div class="p-sub">06/13</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">12~15万</div>
+            <div class="p-lbl">冲量能力(峰值+20%)</div>
+            <div class="p-up">↑ 大促可冲量级</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">3~5万/日</div>
+            <div class="p-lbl">日常日耗</div>
+            <div class="p-sub">近30天日均</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">2.8x</div>
+            <div class="p-lbl">峰值/日常倍数</div>
+            <div class="p-sub">冲量弹性</div>
+        </div>
+    </div>
+</div>
+    
+    <div class="kpi-grid">
+        <div class="kpi-item"><div class="val">3~5万/日</div><div class="lbl">日耗(万/日)</div><div class="cmp">上期 1~3万/日 <span style="color:#FF6D5E;font-weight:600">+76%</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#3E79F0">1.29</div><div class="lbl">ROI (良好)</div><div class="cmp"><span style="color:#76C84D">+0.04</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#3E79F0">3.7%</div><div class="lbl">CVR (良好)</div><div class="cmp"><span style="color:#FF6D5E">低于大盘42%</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#3E79F0">1.6%</div><div class="lbl">CTR (良好)</div><div class="cmp"><span style="color:#FF6D5E">低于大盘48%</span></div></div>
+        <div class="kpi-item"><div class="val">1~5万/日</div><div class="lbl">GMV(万/日)</div><div class="cmp">1~5万/日</div></div>
+    </div>
+    
+    <!-- 消耗趋势（相对值） -->
+    <div class="detail-box" style="margin-bottom:12px">
+        <div class="d-title">日耗趋势（近30天，相对日均=100%）</div>
+        <div id="chart_258713316" class="trend-chart"></div>
+    </div>
+    
+    <div class="kpi-grid" style="grid-template-columns:repeat(6,1fr)">
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥169</div><div class="lbl">CPM</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥318</div><div class="lbl">CPA</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥408</div><div class="lbl">客单价</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">18</div><div class="lbl">账户数</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">24537</div><div class="lbl">唯一性ID</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px;color:#FF6D5E">85%</div><div class="lbl">创意重复度</div></div>
+    </div>
+    
+    <div class="detail-row">
+        <div class="detail-box">
+            <div class="d-title">直播漏斗</div>
+            <div class="funnel-bar" style="width:6.957651257230999%;background:linear-gradient(90deg,#3E79F0,#5B8DEF)">进播率 1.0%</div>
+            <div class="funnel-bar" style="width:68.81726562709682%;background:linear-gradient(90deg,#76C84D,#8FD960)">商品点击率 55.1%</div>
+            <div class="funnel-bar" style="width:37.109079829372334%;background:linear-gradient(90deg,#FFAE19,#FFC44D)">下单率 9.3%</div>
+            <div class="d-title" style="margin-top:8px">核心商品</div>
+            <div style="font-size:12px;color:#555;margin-bottom:2px">[长辈送礼]汤臣倍健旗舰96金装鱼油高纯浓度omega3成人DHA深海鱼油软胶囊...</div>
+            <div style="font-size:12px;color:#888">客单价: ¥408</div>
+        </div>
+        <div class="detail-box">
+            <div class="d-title">智投基建</div>
+            <div class="smart-bar">
+                <span>智投渗透率: <strong style="color:#76C84D">76%</strong></span>
+                <div style="flex:1;height:12px;background:#F0F0F0;border-radius:6px;overflow:hidden">
+                    <div style="width:76.25436147458846%;height:100%;background:#76C84D;border-radius:6px"></div>
+                </div>
+            </div>
+            <div style="font-size:11px;color:#555;padding:2px 0">• 3001 (短直双开): 1~3万/日 ROI1.32</div><div style="font-size:11px;color:#555;padding:2px 0">• 0 (非智投广告): <1万/日 ROI1.24</div><div style="font-size:11px;color:#555;padding:2px 0">• 3002 (单链路智投): <1万/日 ROI1.15</div>
+            <div class="d-title" style="margin-top:8px">基建诊断</div>
+            <span class="infra-tag infra-bad">创意重复度过高</span><span class="infra-tag infra-bad">DCID/TID不足</span><span class="infra-tag infra-good">智投深度渗透</span><span class="infra-tag infra-warn">账户数适中</span>
+            <div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 深度使用智投（单链路/短直双开），自动化投放成熟</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 18个账户并行投放，基建规模充足</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 智投+ROI双优，闭环投放效率高</div>
+        </div>
+    </div>
+    
+    <!-- 非微信版位 -->
+    <div class="detail-box" style="margin-top:12px">
+        <div class="d-title">非微信版位拿量 (该直播间非微信版位消耗较少)</div>
+        <div class="nonwx-item"><span>腾讯新闻: 1~5万 ROI1.33 CTR2.4%</span></div><div class="nonwx-item"><span>微视: <1万 ROI0.59 CTR3.4%</span></div><div class="nonwx-item"><span>移动联盟: <1万 ROI0.30 CTR19.3%</span></div>
+        
+    </div>
+    
+    <div class="highlight-box">
+        <div class="title">Case亮点</div>
+        <ul><li>ROI 1.29，<span style="color:#76C84D">优于大盘10%</span></li><li>商品点击率 55.1%，<span style="color:#76C84D">优于大盘128%</span></li><li>日耗环比+76%</li><li>GMV 1~5万/日</li><li>历史峰值日耗达日均2.8倍，冲量弹性强</li><li>智投渗透率 76%，深度使用智投</li></ul>
+    </div>
+</div>
+
+<div class="case-card new-entry">
+    <div class="case-title">
+        <span class="cat-tag" style="background:#8E84FD">辅助降血糖</span>
+        <h2>资膳堂糖管理</h2>
+        <span style="font-size:12px;color:#888">ID: 698084617</span>
+        <span style="background:#FFF8E6;color:#FFAE19;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">NEW入局</span>
+    </div>
+    
+    
+<div class="peak-box">
+    <div class="p-title"><span class="fire">🔥</span> 峰值冲量能力 <span class="surge-badge">618冲量+131%</span></div>
+    <div class="peak-grid">
+        <div class="peak-item">
+            <div class="p-val">12~15万</div>
+            <div class="p-lbl">历史峰值日耗</div>
+            <div class="p-sub">06/20</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">15~18万</div>
+            <div class="p-lbl">冲量能力(峰值+20%)</div>
+            <div class="p-up">↑ 大促可冲量级</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">5~10万/日</div>
+            <div class="p-lbl">日常日耗</div>
+            <div class="p-sub">近30天日均</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">2.4x</div>
+            <div class="p-lbl">峰值/日常倍数</div>
+            <div class="p-sub">冲量弹性</div>
+        </div>
+    </div>
+</div>
+    
+    <div class="kpi-grid">
+        <div class="kpi-item"><div class="val">3~5万/日</div><div class="lbl">日耗(万/日)</div><div class="cmp">上期 — <span style="color:#FFAE19;font-weight:700">NEW</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#FF6D5E">0.95</div><div class="lbl">ROI (需优化)</div><div class="cmp">—</div></div>
+        <div class="kpi-item"><div class="val" style="color:#76C84D">5.1%</div><div class="lbl">CVR (优秀)</div><div class="cmp"><span style="color:#FF6D5E">低于大盘21%</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#76C84D">4.2%</div><div class="lbl">CTR (优秀)</div><div class="cmp"><span style="color:#76C84D">优于大盘41%</span></div></div>
+        <div class="kpi-item"><div class="val">1~5万/日</div><div class="lbl">GMV(万/日)</div><div class="cmp">1~5万/日</div></div>
+    </div>
+    
+    <!-- 消耗趋势（相对值） -->
+    <div class="detail-box" style="margin-bottom:12px">
+        <div class="d-title">日耗趋势（近30天，相对日均=100%）</div>
+        <div id="chart_698084617" class="trend-chart"></div>
+    </div>
+    
+    <div class="kpi-grid" style="grid-template-columns:repeat(6,1fr)">
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥95</div><div class="lbl">CPM</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥51</div><div class="lbl">CPA</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥49</div><div class="lbl">客单价</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">23</div><div class="lbl">账户数</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">22498</div><div class="lbl">唯一性ID</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px;color:#FFAE19">60%</div><div class="lbl">创意重复度</div></div>
+    </div>
+    
+    <div class="detail-row">
+        <div class="detail-box">
+            <div class="d-title">直播漏斗</div>
+            <div class="funnel-bar" style="width:21.18658678157154%;background:linear-gradient(90deg,#3E79F0,#5B8DEF)">进播率 3.2%</div>
+            <div class="funnel-bar" style="width:60.00079550275774%;background:linear-gradient(90deg,#76C84D,#8FD960)">商品点击率 48.0%</div>
+            <div class="funnel-bar" style="width:48.27919566898685%;background:linear-gradient(90deg,#FFAE19,#FFC44D)">下单率 12.1%</div>
+            <div class="d-title" style="margin-top:8px">核心商品</div>
+            <div style="font-size:12px;color:#555;margin-bottom:2px">[调节血糖]资善堂能觉牌西洋参葡萄籽铬酵母片0.6g/片*10片/板*2板</div>
+            <div style="font-size:12px;color:#888">客单价: ¥49</div>
+        </div>
+        <div class="detail-box">
+            <div class="d-title">智投基建</div>
+            <div class="smart-bar">
+                <span>智投渗透率: <strong style="color:#76C84D">71%</strong></span>
+                <div style="flex:1;height:12px;background:#F0F0F0;border-radius:6px;overflow:hidden">
+                    <div style="width:71.0541225456679%;height:100%;background:#76C84D;border-radius:6px"></div>
+                </div>
+            </div>
+            <div style="font-size:11px;color:#555;padding:2px 0">• 3002 (单链路智投): 1~3万/日 ROI0.96</div><div style="font-size:11px;color:#555;padding:2px 0">• 0 (非智投广告): <1万/日 ROI0.93</div>
+            <div class="d-title" style="margin-top:8px">基建诊断</div>
+            <span class="infra-tag infra-warn">创意重复度需关注</span><span class="infra-tag infra-bad">DCID/TID不足</span><span class="infra-tag infra-good">智投深度渗透</span><span class="infra-tag infra-good">多账户并行</span>
+            <div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 深度使用智投（单链路/短直双开），自动化投放成熟</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 23个账户并行投放，基建规模充足</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 非微信版位有拿量，版位拓展意识强</div>
+        </div>
+    </div>
+    
+    <!-- 非微信版位 -->
+    <div class="detail-box" style="margin-top:12px">
+        <div class="d-title">非微信版位拿量 </div>
+        <div class="nonwx-item"><span>腾讯新闻: 5~10万 ROI1.02 CTR3.9%</span></div><div class="nonwx-item"><span>微视: 1~5万 ROI1.01 CTR4.5%</span></div><div class="nonwx-item"><span>腾讯视频: 1~5万 ROI1.12 CTR5.8%</span></div>
+        <div style="font-size:11px;color:#76C84D;margin-top:4px">非微信版位日耗 <1万/日，多版位拓展能力强</div>
+    </div>
+    
+    <div class="highlight-box">
+        <div class="title">Case亮点</div>
+        <ul><li>CVR 5.1% 优秀，<span style="color:#FF6D5E">低于大盘21%</span></li><li>CTR 4.2% 优秀，<span style="color:#76C84D">优于大盘41%</span></li><li>商品点击率 48.0%，<span style="color:#76C84D">优于大盘99%</span></li><li>下单率 12.1%，<span style="color:#999">持平</span></li><li>历史峰值日耗达日均2.4倍，冲量弹性强</li><li>618冲量+131%，大促拿量能力突出</li><li>智投渗透率 71%，深度使用智投</li><li>非微信版位拿量 <1万/日，多版位拓展</li></ul>
+    </div>
+</div>
+
+<div class="case-card ">
+    <div class="case-title">
+        <span class="cat-tag" style="background:#76C84D">祛黄褐斑+贫血</span>
+        <h2>美媛春保健品官方直播间</h2>
+        <span style="font-size:12px;color:#888">ID: 274189373</span>
+        
+    </div>
+    
+    
+<div class="peak-box">
+    <div class="p-title"><span class="fire">🔥</span> 峰值冲量能力 </div>
+    <div class="peak-grid">
+        <div class="peak-item">
+            <div class="p-val">3~5万</div>
+            <div class="p-lbl">历史峰值日耗</div>
+            <div class="p-sub">06/12</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">5~8万</div>
+            <div class="p-lbl">冲量能力(峰值+20%)</div>
+            <div class="p-up">↑ 大促可冲量级</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">1~3万/日</div>
+            <div class="p-lbl">日常日耗</div>
+            <div class="p-sub">近30天日均</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">2.3x</div>
+            <div class="p-lbl">峰值/日常倍数</div>
+            <div class="p-sub">冲量弹性</div>
+        </div>
+    </div>
+</div>
+    
+    <div class="kpi-grid">
+        <div class="kpi-item"><div class="val">1~3万/日</div><div class="lbl">日耗(万/日)</div><div class="cmp">上期 3~5万/日 <span style="color:#76C84D;font-weight:600">-48%</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#3E79F0">1.37</div><div class="lbl">ROI (良好)</div><div class="cmp"><span style="color:#FF6D5E">-0.09</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#76C84D">7.5%</div><div class="lbl">CVR (优秀)</div><div class="cmp"><span style="color:#76C84D">优于大盘16%</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#3E79F0">1.7%</div><div class="lbl">CTR (良好)</div><div class="cmp"><span style="color:#FF6D5E">低于大盘44%</span></div></div>
+        <div class="kpi-item"><div class="val">1~5万/日</div><div class="lbl">GMV(万/日)</div><div class="cmp">1~5万/日</div></div>
+    </div>
+    
+    <!-- 消耗趋势（相对值） -->
+    <div class="detail-box" style="margin-bottom:12px">
+        <div class="d-title">日耗趋势（近30天，相对日均=100%）</div>
+        <div id="chart_274189373" class="trend-chart"></div>
+    </div>
+    
+    <div class="kpi-grid" style="grid-template-columns:repeat(6,1fr)">
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥84</div><div class="lbl">CPM</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥99</div><div class="lbl">CPA</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥136</div><div class="lbl">客单价</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">320</div><div class="lbl">账户数</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">20222</div><div class="lbl">唯一性ID</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px;color:#76C84D">42%</div><div class="lbl">创意重复度</div></div>
+    </div>
+    
+    <div class="detail-row">
+        <div class="detail-box">
+            <div class="d-title">直播漏斗</div>
+            <div class="funnel-bar" style="width:61.407968169701924%;background:linear-gradient(90deg,#3E79F0,#5B8DEF)">进播率 9.2%</div>
+            <div class="funnel-bar" style="width:9.750976360666328%;background:linear-gradient(90deg,#76C84D,#8FD960)">商品点击率 7.8%</div>
+            <div class="funnel-bar" style="width:46.944302704400044%;background:linear-gradient(90deg,#FFAE19,#FFC44D)">下单率 11.7%</div>
+            <div class="d-title" style="margin-top:8px">核心商品</div>
+            <div style="font-size:12px;color:#555;margin-bottom:2px">【美媛春官方正品  非遗认证去黄褐斑】2026新品美媛春口服液好气色健康美祛黄褐...</div>
+            <div style="font-size:12px;color:#888">客单价: ¥136</div>
+        </div>
+        <div class="detail-box">
+            <div class="d-title">智投基建</div>
+            <div class="smart-bar">
+                <span>智投渗透率: <strong style="color:#FF6D5E">24%</strong></span>
+                <div style="flex:1;height:12px;background:#F0F0F0;border-radius:6px;overflow:hidden">
+                    <div style="width:24.18314984789019%;height:100%;background:#FFAE19;border-radius:6px"></div>
+                </div>
+            </div>
+            <div style="font-size:11px;color:#555;padding:2px 0">• 0 (非智投广告): 1~3万/日 ROI1.39</div><div style="font-size:11px;color:#555;padding:2px 0">• 3002 (单链路智投): <1万/日 ROI1.32</div><div style="font-size:11px;color:#555;padding:2px 0">• 4001 (全域通直播): <1万/日 ROI1.47</div>
+            <div class="d-title" style="margin-top:8px">基建诊断</div>
+            <span class="infra-tag infra-good">创意重复度健康</span><span class="infra-tag infra-bad">DCID/TID不足</span><span class="infra-tag infra-bad">智投渗透不足</span><span class="infra-tag infra-good">多账户并行</span>
+            <div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 创意重复度健康，素材差异化做得好</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 320个账户并行投放，基建规模充足</div>
+        </div>
+    </div>
+    
+    <!-- 非微信版位 -->
+    <div class="detail-box" style="margin-top:12px">
+        <div class="d-title">非微信版位拿量 (该直播间非微信版位消耗较少)</div>
+        <div class="nonwx-item"><span>腾讯新闻: <1万 ROI1.51 CTR2.2%</span></div><div class="nonwx-item"><span>微视: <1万 ROI1.27 CTR2.4%</span></div><div class="nonwx-item"><span>酷狗音乐: <1万 ROI1.01 CTR54.6%</span></div>
+        
+    </div>
+    
+    <div class="highlight-box">
+        <div class="title">Case亮点</div>
+        <ul><li>ROI 1.37，<span style="color:#76C84D">优于大盘18%</span></li><li>CVR 7.5% 优秀，<span style="color:#76C84D">优于大盘16%</span></li><li>创意重复度 42% 健康</li><li>历史峰值日耗达日均2.3倍，冲量弹性强</li></ul>
+    </div>
+</div>
+
+<div class="case-card ">
+    <div class="case-title">
+        <span class="cat-tag" style="background:#11CFCF">增强免疫力+骨密度</span>
+        <h2>黄金搭档官方直播间</h2>
+        <span style="font-size:12px;color:#888">ID: 662528503</span>
+        
+    </div>
+    
+    
+<div class="peak-box">
+    <div class="p-title"><span class="fire">🔥</span> 峰值冲量能力 </div>
+    <div class="peak-grid">
+        <div class="peak-item">
+            <div class="p-val">5~8万</div>
+            <div class="p-lbl">历史峰值日耗</div>
+            <div class="p-sub">06/07</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">8~10万</div>
+            <div class="p-lbl">冲量能力(峰值+20%)</div>
+            <div class="p-up">↑ 大促可冲量级</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">1~3万/日</div>
+            <div class="p-lbl">日常日耗</div>
+            <div class="p-sub">近30天日均</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">3.8x</div>
+            <div class="p-lbl">峰值/日常倍数</div>
+            <div class="p-sub">冲量弹性</div>
+        </div>
+    </div>
+</div>
+    
+    <div class="kpi-grid">
+        <div class="kpi-item"><div class="val">1~3万/日</div><div class="lbl">日耗(万/日)</div><div class="cmp">上期 1~3万/日 <span style="color:#76C84D;font-weight:600">-21%</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#3E79F0">1.20</div><div class="lbl">ROI (良好)</div><div class="cmp"><span style="color:#76C84D">+0.33</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#3E79F0">3.4%</div><div class="lbl">CVR (良好)</div><div class="cmp"><span style="color:#FF6D5E">低于大盘47%</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#76C84D">2.7%</div><div class="lbl">CTR (优秀)</div><div class="cmp"><span style="color:#999">持平</span></div></div>
+        <div class="kpi-item"><div class="val">1~5万/日</div><div class="lbl">GMV(万/日)</div><div class="cmp">1~5万/日</div></div>
+    </div>
+    
+    <!-- 消耗趋势（相对值） -->
+    <div class="detail-box" style="margin-bottom:12px">
+        <div class="d-title">日耗趋势（近30天，相对日均=100%）</div>
+        <div id="chart_662528503" class="trend-chart"></div>
+    </div>
+    
+    <div class="kpi-grid" style="grid-template-columns:repeat(6,1fr)">
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥160</div><div class="lbl">CPM</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥197</div><div class="lbl">CPA</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥238</div><div class="lbl">客单价</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">141</div><div class="lbl">账户数</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">16970</div><div class="lbl">唯一性ID</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px;color:#76C84D">10%</div><div class="lbl">创意重复度</div></div>
+    </div>
+    
+    <div class="detail-row">
+        <div class="detail-box">
+            <div class="d-title">直播漏斗</div>
+            <div class="funnel-bar" style="width:9.546639979637597%;background:linear-gradient(90deg,#3E79F0,#5B8DEF)">进播率 1.4%</div>
+            <div class="funnel-bar" style="width:60.24364173975586%;background:linear-gradient(90deg,#76C84D,#8FD960)">商品点击率 48.2%</div>
+            <div class="funnel-bar" style="width:46.87642498860009%;background:linear-gradient(90deg,#FFAE19,#FFC44D)">下单率 11.7%</div>
+            <div class="d-title" style="margin-top:8px">核心商品</div>
+            <div style="font-size:12px;color:#555;margin-bottom:2px">黄金搭档洋参牦牛骨粉增强免疫力增加骨密度中老年补品营养品</div>
+            <div style="font-size:12px;color:#888">客单价: ¥238</div>
+        </div>
+        <div class="detail-box">
+            <div class="d-title">智投基建</div>
+            <div class="smart-bar">
+                <span>智投渗透率: <strong style="color:#FF6D5E">1%</strong></span>
+                <div style="flex:1;height:12px;background:#F0F0F0;border-radius:6px;overflow:hidden">
+                    <div style="width:0.6007116025654798%;height:100%;background:#FFAE19;border-radius:6px"></div>
+                </div>
+            </div>
+            <div style="font-size:11px;color:#555;padding:2px 0">• 0 (非智投广告): 1~3万/日 ROI1.20</div><div style="font-size:11px;color:#555;padding:2px 0">• 3004 (推直播): <1万/日 ROI2.21</div>
+            <div class="d-title" style="margin-top:8px">基建诊断</div>
+            <span class="infra-tag infra-good">创意重复度健康</span><span class="infra-tag infra-bad">DCID/TID不足</span><span class="infra-tag infra-bad">智投渗透不足</span><span class="infra-tag infra-good">多账户并行</span>
+            <div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 创意重复度健康，素材差异化做得好</div><div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 141个账户并行投放，基建规模充足</div>
+        </div>
+    </div>
+    
+    <!-- 非微信版位 -->
+    <div class="detail-box" style="margin-top:12px">
+        <div class="d-title">非微信版位拿量 </div>
+        <div class="nonwx-item"><span>腾讯新闻: 1~5万 ROI1.01 CTR4.5%</span></div><div class="nonwx-item"><span>微视: 1~5万 ROI1.32 CTR4.4%</span></div><div class="nonwx-item"><span>全民K歌: <1万 ROI0.75 CTR49.7%</span></div>
+        
+    </div>
+    
+    <div class="highlight-box">
+        <div class="title">Case亮点</div>
+        <ul><li>ROI 1.20，<span style="color:#999">持平</span></li><li>商品点击率 48.2%，<span style="color:#76C84D">优于大盘100%</span></li><li>创意重复度 10% 健康</li><li>ROI较上期提升+0.33</li><li>历史峰值日耗达日均3.8倍，冲量弹性强</li><li>创意重复度仅10%，基建极健康</li></ul>
+    </div>
+</div>
+
+<div class="case-card new-entry">
+    <div class="case-title">
+        <span class="cat-tag" style="background:#FFAE19">通便</span>
+        <h2>万秘堂健康研究所</h2>
+        <span style="font-size:12px;color:#888">ID: 692392318</span>
+        <span style="background:#FFF8E6;color:#FFAE19;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">NEW入局</span>
+    </div>
+    
+    
+<div class="peak-box">
+    <div class="p-title"><span class="fire">🔥</span> 峰值冲量能力 </div>
+    <div class="peak-grid">
+        <div class="peak-item">
+            <div class="p-val">2~3万</div>
+            <div class="p-lbl">历史峰值日耗</div>
+            <div class="p-sub">06/07</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">3~5万</div>
+            <div class="p-lbl">冲量能力(峰值+20%)</div>
+            <div class="p-up">↑ 大促可冲量级</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">1~3万/日</div>
+            <div class="p-lbl">日常日耗</div>
+            <div class="p-sub">近30天日均</div>
+        </div>
+        <div class="peak-item">
+            <div class="p-val">2.6x</div>
+            <div class="p-lbl">峰值/日常倍数</div>
+            <div class="p-sub">冲量弹性</div>
+        </div>
+    </div>
+</div>
+    
+    <div class="kpi-grid">
+        <div class="kpi-item"><div class="val"><1万/日</div><div class="lbl">日耗(万/日)</div><div class="cmp">上期 — <span style="color:#FFAE19;font-weight:700">NEW</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#FF6D5E">0.97</div><div class="lbl">ROI (需优化)</div><div class="cmp">—</div></div>
+        <div class="kpi-item"><div class="val" style="color:#76C84D">13.6%</div><div class="lbl">CVR (优秀)</div><div class="cmp"><span style="color:#76C84D">优于大盘111%</span></div></div>
+        <div class="kpi-item"><div class="val" style="color:#76C84D">3.0%</div><div class="lbl">CTR (优秀)</div><div class="cmp"><span style="color:#999">持平</span></div></div>
+        <div class="kpi-item"><div class="val"><1万/日</div><div class="lbl">GMV(万/日)</div><div class="cmp"><1万/日</div></div>
+    </div>
+    
+    <!-- 消耗趋势（相对值） -->
+    <div class="detail-box" style="margin-bottom:12px">
+        <div class="d-title">日耗趋势（近30天，相对日均=100%）</div>
+        <div id="chart_692392318" class="trend-chart"></div>
+    </div>
+    
+    <div class="kpi-grid" style="grid-template-columns:repeat(6,1fr)">
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥103</div><div class="lbl">CPM</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥32</div><div class="lbl">CPA</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">¥76</div><div class="lbl">客单价</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">6</div><div class="lbl">账户数</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px">7529</div><div class="lbl">唯一性ID</div></div>
+        <div class="kpi-item"><div class="val" style="font-size:16px;color:#76C84D">23%</div><div class="lbl">创意重复度</div></div>
+    </div>
+    
+    <div class="detail-row">
+        <div class="detail-box">
+            <div class="d-title">直播漏斗</div>
+            <div class="funnel-bar" style="width:14.251690359922517%;background:linear-gradient(90deg,#3E79F0,#5B8DEF)">进播率 2.1%</div>
+            <div class="funnel-bar" style="width:57.93267368910231%;background:linear-gradient(90deg,#76C84D,#8FD960)">商品点击率 46.3%</div>
+            <div class="funnel-bar" style="width:53.678713181533325%;background:linear-gradient(90deg,#FFAE19,#FFC44D)">下单率 13.4%</div>
+            <div class="d-title" style="margin-top:8px">核心商品</div>
+            <div style="font-size:12px;color:#555;margin-bottom:2px">(拍1发2盒+加赠3袋)万秘堂淳药师黄芪麦冬膏|蓝帽资质|温润养护肠道舒爽</div>
+            <div style="font-size:12px;color:#888">客单价: ¥77</div>
+        </div>
+        <div class="detail-box">
+            <div class="d-title">智投基建</div>
+            <div class="smart-bar">
+                <span>智投渗透率: <strong style="color:#FF6D5E">7%</strong></span>
+                <div style="flex:1;height:12px;background:#F0F0F0;border-radius:6px;overflow:hidden">
+                    <div style="width:7.220186926968883%;height:100%;background:#FFAE19;border-radius:6px"></div>
+                </div>
+            </div>
+            <div style="font-size:11px;color:#555;padding:2px 0">• 0 (非智投广告): <1万/日 ROI0.97</div><div style="font-size:11px;color:#555;padding:2px 0">• 3002 (单链路智投): <1万/日 ROI0.97</div>
+            <div class="d-title" style="margin-top:8px">基建诊断</div>
+            <span class="infra-tag infra-good">创意重复度健康</span><span class="infra-tag infra-bad">DCID/TID不足</span><span class="infra-tag infra-bad">智投渗透不足</span><span class="infra-tag infra-warn">账户数适中</span>
+            <div style="font-size:11px;color:#2D8A4E;padding:2px 0;margin-top:4px">✓ 创意重复度健康，素材差异化做得好</div>
+        </div>
+    </div>
+    
+    <!-- 非微信版位 -->
+    <div class="detail-box" style="margin-top:12px">
+        <div class="d-title">非微信版位拿量 (该直播间非微信版位消耗较少)</div>
+        <div class="nonwx-item"><span>腾讯新闻: <1万 ROI0.00 CTR2.8%</span></div><div class="nonwx-item"><span>微视: <1万 ROI0.00 CTR4.0%</span></div><div class="nonwx-item"><span>腾讯视频: <1万 ROI0.00 CTR24.6%</span></div>
+        
+    </div>
+    
+    <div class="highlight-box">
+        <div class="title">Case亮点</div>
+        <ul><li>CVR 13.6% 优秀，<span style="color:#76C84D">优于大盘111%</span></li><li>CTR 3.0% 优秀，<span style="color:#999">持平</span></li><li>商品点击率 46.3%，<span style="color:#76C84D">优于大盘92%</span></li><li>下单率 13.4%，<span style="color:#999">持平</span></li><li>创意重复度 23% 健康</li><li>历史峰值日耗达日均2.6倍，冲量弹性强</li></ul>
+    </div>
+</div>
+
+<div class="section-intro">
+    <h2>Case包装建议 & 闭环基建亮点</h2>
+    <p style="margin-top:8px;font-size:13px;line-height:2">
+        <strong style="color:#FF6D5E">葵花药业品牌自营店</strong>：减肥赛道规模化标杆，日耗5~10万/日，CVR 8.24%远超大盘28%，商品点击率66%漏斗极健康；智投渗透率84%深度使用单链路智投，创意重复度60%健康，多账户(22个)并行基建成熟；非微信版位日耗<1万/日，版位拓展意识强；历史峰值日耗15~18万，冲量能力18~20万（峰值+20%），弹性1.8倍<br>
+        <strong style="color:#3E79F0">汤臣倍健官方甄选</strong>：高客单价精准转化案例，ROI 1.29品类最高，客单价¥408高端定位；短直双开智投ROI 1.32优于非智投，智投策略精准；但创意重复度85%需优化，建议接入妙思托管+多OG并行降重；峰值日耗10~12万，冲量能力12~15万<br>
+        <strong style="color:#8E84FD">资膳堂糖管理</strong>：新赛道快速起量案例，CTR 4.22%远超大盘41%，日耗3~5万/日；智投渗透率71%深度使用单链路，创意重复度60%健康；非微信版位日耗<1万/日，多版位拓展是起量关键杠杆；618冲量+131%唯一增长直播间；峰值日耗12~15万，冲量能力15~18万，弹性2.4倍<br>
+        <strong style="color:#76C84D">美媛春保健品官方直播间</strong>：高ROI精准获客案例，ROI 1.37全场最高，日耗1~3万/日；进播率9.2%+创意重复度42%极健康；320个账户并行基建规模行业领先；但智投渗透率仅24%，提升智投渗透是下一步优化方向；峰值日耗3~5万，冲量能力5~8万<br>
+        <strong style="color:#11CFCF">黄金搭档官方直播间</strong>：品牌力驱动+转化提升空间案例，CTR 2.7%优秀，创意重复度10%极健康（全场最低）；智投渗透率1%全手动投放，建议接入智投提升CVR(当前3.45%偏低)；峰值日耗5~8万，冲量能力8~10万，弹性3.8倍（全场最高）<br>
+        <strong style="color:#FFAE19">万秘堂健康研究所</strong>：高转化率直播带货案例，CVR 13.59%全场最高，下单率12.1%远超大盘；创意重复度23%极健康；但智投渗透率7%较低+ROI 0.97&lt;1，需优化出价策略和智投使用；峰值日耗2~3万，冲量能力3~5万
+    </p>
+    <h2 style="margin-top:16px">保健食品闭环基建做得好的共性特征</h2>
+    <p style="margin-top:8px;font-size:13px;line-height:2">
+        ① <strong>智投深度渗透</strong>：葵花(84%)、汤臣倍健(76%)、资膳堂(71%)三家智投渗透率&gt;70%，自动化投放成熟<br>
+        ② <strong>创意差异化健康</strong>：黄金搭档(10%)、万秘堂(23%)、美媛春(42%)创意重复度&lt;50%，素材生态健康<br>
+        ③ <strong>多账户并行</strong>：美媛春320个账户、葵花22个账户，基建规模支撑大消耗<br>
+        ④ <strong>非微信版位拓展</strong>：葵花和资膳堂非微信版位有拿量，腾讯新闻/微视版位CTR 3-5%表现优秀<br>
+        ⑤ <strong>漏斗转化效率</strong>：葵花商品点击率66%、万秘堂下单率12.1%，直播运营能力强<br>
+        ⑥ <strong>峰值冲量弹性</strong>：黄金搭档峰值达日均3.8倍（全场最高）、资膳堂2.4倍、葵花1.8倍，大促冲量能力突出
+    </p>
+</div>
+
+</div>
+
+<script>
+// 渲染趋势图（用相对值，日均=100%）
+
+
+var c_chart_266214836 = echarts.init(document.getElementById('chart_266214836'));
+c_chart_266214836.setOption({"tooltip": {"trigger": "axis", "axisPointer": {"type": "cross"}, "formatter": "function(params){var d=params[0].name;var bar=params[0];var line=params[1];return d+'<br/>日耗相对值:'+bar.value+'%<br/>ROI:'+line.value;}"}, "grid": {"left": "8%", "right": "8%", "top": "10%", "bottom": "15%"}, "xAxis": {"type": "category", "data": ["06/02", "06/03", "06/04", "06/05", "06/06", "06/07", "06/08", "06/09", "06/10", "06/11", "06/12", "06/13", "06/14", "06/15", "06/16", "06/17", "06/18", "06/19", "06/20", "06/21", "06/22", "06/23", "06/24"], "axisLabel": {"fontSize": 10, "rotate": 45}}, "yAxis": [{"type": "value", "name": "日耗(相对%)", "axisLabel": {"fontSize": 10}}, {"type": "value", "name": "ROI", "axisLabel": {"fontSize": 10}, "splitLine": {"show": false}}], "series": [{"name": "日耗(相对%)", "type": "bar", "data": [57.7, 72.8, 147.3, 108.0, 113.5, 149.9, 184.2, 130.4, 141.0, 111.1, 153.8, 0.0, 65.6, 61.6, 180.8, 174.8, 94.8, 81.8, 80.5, 0.0, 0.0, 48.3, 142.3], "itemStyle": {"color": "#FF6D5E"}, "yAxisIndex": 0}, {"name": "ROI", "type": "line", "data": [1.36, 1.37, 1.34, 1.27, 1.23, 1.21, 1.23, 1.25, 1.22, 1.24, 1.03, 12.59, 1.1, 1.17, 1.14, 1.12, 1.25, 1.23, 1.22, 0.0, 0.0, 1.21, 1.24], "yAxisIndex": 1, "lineStyle": {"color": "#FFAE19", "width": 2}, "itemStyle": {"color": "#FFAE19"}, "symbol": "circle", "symbolSize": 4}]});
+
+
+var c_chart_258713316 = echarts.init(document.getElementById('chart_258713316'));
+c_chart_258713316.setOption({"tooltip": {"trigger": "axis", "axisPointer": {"type": "cross"}, "formatter": "function(params){var d=params[0].name;var bar=params[0];var line=params[1];return d+'<br/>日耗相对值:'+bar.value+'%<br/>ROI:'+line.value;}"}, "grid": {"left": "8%", "right": "8%", "top": "10%", "bottom": "15%"}, "xAxis": {"type": "category", "data": ["05/26", "05/27", "05/28", "05/29", "05/30", "05/31", "06/01", "06/02", "06/03", "06/04", "06/05", "06/06", "06/07", "06/08", "06/09", "06/10", "06/11", "06/12", "06/13", "06/14", "06/15", "06/16", "06/17", "06/18", "06/19", "06/20", "06/21", "06/22", "06/23", "06/24"], "axisLabel": {"fontSize": 10, "rotate": 45}}, "yAxis": [{"type": "value", "name": "日耗(相对%)", "axisLabel": {"fontSize": 10}}, {"type": "value", "name": "ROI", "axisLabel": {"fontSize": 10}, "splitLine": {"show": false}}], "series": [{"name": "日耗(相对%)", "type": "bar", "data": [49.6, 45.2, 72.4, 30.0, 52.6, 46.1, 55.6, 93.3, 47.6, 55.8, 177.6, 134.2, 112.4, 151.6, 96.8, 87.3, 66.2, 81.4, 282.8, 190.3, 180.4, 131.2, 91.0, 97.0, 96.0, 99.2, 68.0, 65.7, 117.1, 125.5], "itemStyle": {"color": "#3E79F0"}, "yAxisIndex": 0}, {"name": "ROI", "type": "line", "data": [1.15, 1.03, 1.14, 1.23, 1.44, 1.18, 1.21, 1.1, 1.05, 1.47, 1.32, 1.14, 1.28, 1.72, 1.25, 1.29, 1.29, 1.33, 1.27, 1.38, 1.17, 1.21, 1.42, 1.37, 1.2, 1.38, 1.31, 1.36, 1.23, 1.22], "yAxisIndex": 1, "lineStyle": {"color": "#FFAE19", "width": 2}, "itemStyle": {"color": "#FFAE19"}, "symbol": "circle", "symbolSize": 4}]});
+
+
+var c_chart_698084617 = echarts.init(document.getElementById('chart_698084617'));
+c_chart_698084617.setOption({"tooltip": {"trigger": "axis", "axisPointer": {"type": "cross"}, "formatter": "function(params){var d=params[0].name;var bar=params[0];var line=params[1];return d+'<br/>日耗相对值:'+bar.value+'%<br/>ROI:'+line.value;}"}, "grid": {"left": "8%", "right": "8%", "top": "10%", "bottom": "15%"}, "xAxis": {"type": "category", "data": ["06/10", "06/11", "06/12", "06/13", "06/14", "06/15", "06/16", "06/17", "06/18", "06/19", "06/20", "06/21", "06/22", "06/23", "06/24"], "axisLabel": {"fontSize": 10, "rotate": 45}}, "yAxis": [{"type": "value", "name": "日耗(相对%)", "axisLabel": {"fontSize": 10}}, {"type": "value", "name": "ROI", "axisLabel": {"fontSize": 10}, "splitLine": {"show": false}}], "series": [{"name": "日耗(相对%)", "type": "bar", "data": [1.2, 12.2, 46.9, 61.7, 68.6, 122.8, 90.9, 92.8, 93.1, 107.8, 236.8, 234.8, 171.7, 110.8, 47.9], "itemStyle": {"color": "#8E84FD"}, "yAxisIndex": 0}, {"name": "ROI", "type": "line", "data": [0.51, 0.79, 0.78, 0.78, 0.81, 0.85, 0.91, 0.88, 0.9, 0.97, 0.99, 1.01, 1.04, 1.05, 1.16], "yAxisIndex": 1, "lineStyle": {"color": "#FFAE19", "width": 2}, "itemStyle": {"color": "#FFAE19"}, "symbol": "circle", "symbolSize": 4}]});
+
+
+var c_chart_274189373 = echarts.init(document.getElementById('chart_274189373'));
+c_chart_274189373.setOption({"tooltip": {"trigger": "axis", "axisPointer": {"type": "cross"}, "formatter": "function(params){var d=params[0].name;var bar=params[0];var line=params[1];return d+'<br/>日耗相对值:'+bar.value+'%<br/>ROI:'+line.value;}"}, "grid": {"left": "8%", "right": "8%", "top": "10%", "bottom": "15%"}, "xAxis": {"type": "category", "data": ["05/26", "05/27", "05/28", "05/29", "05/30", "05/31", "06/01", "06/02", "06/03", "06/04", "06/05", "06/06", "06/07", "06/08", "06/09", "06/10", "06/11", "06/12", "06/13", "06/14", "06/16", "06/17", "06/18", "06/19", "06/20", "06/21", "06/22", "06/23", "06/24"], "axisLabel": {"fontSize": 10, "rotate": 45}}, "yAxis": [{"type": "value", "name": "日耗(相对%)", "axisLabel": {"fontSize": 10}}, {"type": "value", "name": "ROI", "axisLabel": {"fontSize": 10}, "splitLine": {"show": false}}], "series": [{"name": "日耗(相对%)", "type": "bar", "data": [91.9, 128.1, 124.7, 103.7, 151.6, 127.1, 171.1, 152.1, 117.8, 111.5, 147.7, 100.7, 132.0, 1.0, 187.8, 179.9, 225.4, 228.8, 0.5, 0.0, 64.1, 0.5, 0.0, 70.9, 43.5, 48.9, 28.4, 69.9, 90.5], "itemStyle": {"color": "#76C84D"}, "yAxisIndex": 0}, {"name": "ROI", "type": "line", "data": [1.39, 1.39, 1.3, 1.41, 1.5, 1.36, 1.28, 1.54, 1.33, 1.45, 1.33, 1.3, 1.32, 0.09, 1.44, 1.33, 1.34, 1.39, 0.0, 0.0, 1.27, 0.0, 856.67, 1.38, 1.45, 1.38, 1.43, 1.21, 1.38], "yAxisIndex": 1, "lineStyle": {"color": "#FFAE19", "width": 2}, "itemStyle": {"color": "#FFAE19"}, "symbol": "circle", "symbolSize": 4}]});
+
+
+var c_chart_662528503 = echarts.init(document.getElementById('chart_662528503'));
+c_chart_662528503.setOption({"tooltip": {"trigger": "axis", "axisPointer": {"type": "cross"}, "formatter": "function(params){var d=params[0].name;var bar=params[0];var line=params[1];return d+'<br/>日耗相对值:'+bar.value+'%<br/>ROI:'+line.value;}"}, "grid": {"left": "8%", "right": "8%", "top": "10%", "bottom": "15%"}, "xAxis": {"type": "category", "data": ["05/26", "05/27", "05/28", "05/29", "05/30", "05/31", "06/01", "06/02", "06/03", "06/04", "06/05", "06/06", "06/07", "06/08", "06/09", "06/10", "06/11", "06/12", "06/13", "06/14", "06/15", "06/16", "06/17", "06/18", "06/19", "06/20", "06/21", "06/22", "06/23", "06/24"], "axisLabel": {"fontSize": 10, "rotate": 45}}, "yAxis": [{"type": "value", "name": "日耗(相对%)", "axisLabel": {"fontSize": 10}}, {"type": "value", "name": "ROI", "axisLabel": {"fontSize": 10}, "splitLine": {"show": false}}], "series": [{"name": "日耗(相对%)", "type": "bar", "data": [66.1, 57.0, 106.4, 47.3, 65.0, 65.6, 148.3, 188.1, 111.8, 61.8, 63.4, 252.6, 384.2, 0.0, 0.0, 136.5, 123.6, 166.6, 146.7, 77.9, 165.5, 119.8, 32.8, 0.0, 87.6, 65.0, 83.8, 68.8, 64.5, 43.5], "itemStyle": {"color": "#11CFCF"}, "yAxisIndex": 0}, {"name": "ROI", "type": "line", "data": [0.81, 0.87, 1.04, 1.09, 1.13, 0.82, 1.24, 0.96, 0.86, 0.65, 1.17, 1.2, 1.09, 137.33, 75.36, 1.46, 1.3, 1.15, 1.57, 1.24, 1.56, 1.4, 1.51, 0.0, 1.23, 1.24, 1.35, 1.27, 1.28, 1.5], "yAxisIndex": 1, "lineStyle": {"color": "#FFAE19", "width": 2}, "itemStyle": {"color": "#FFAE19"}, "symbol": "circle", "symbolSize": 4}]});
+
+
+var c_chart_692392318 = echarts.init(document.getElementById('chart_692392318'));
+c_chart_692392318.setOption({"tooltip": {"trigger": "axis", "axisPointer": {"type": "cross"}, "formatter": "function(params){var d=params[0].name;var bar=params[0];var line=params[1];return d+'<br/>日耗相对值:'+bar.value+'%<br/>ROI:'+line.value;}"}, "grid": {"left": "8%", "right": "8%", "top": "10%", "bottom": "15%"}, "xAxis": {"type": "category", "data": ["05/29", "05/30", "05/31", "06/01", "06/02", "06/03", "06/07", "06/08", "06/09", "06/10", "06/11", "06/12", "06/13", "06/14", "06/15", "06/16", "06/17", "06/18", "06/19", "06/20", "06/21", "06/22", "06/23", "06/24"], "axisLabel": {"fontSize": 10, "rotate": 45}}, "yAxis": [{"type": "value", "name": "日耗(相对%)", "axisLabel": {"fontSize": 10}}, {"type": "value", "name": "ROI", "axisLabel": {"fontSize": 10}, "splitLine": {"show": false}}], "series": [{"name": "日耗(相对%)", "type": "bar", "data": [1.9, 78.8, 165.4, 39.4, 181.7, 7.7, 262.5, 70.2, 145.2, 101.9, 97.1, 163.5, 159.6, 155.8, 115.4, 124.0, 78.8, 42.3, 102.9, 67.3, 63.5, 44.2, 84.6, 46.2], "itemStyle": {"color": "#FFAE19"}, "yAxisIndex": 0}, {"name": "ROI", "type": "line", "data": [0.85, 0.63, 0.83, 0.82, 0.88, 0.66, 0.89, 0.68, 0.95, 0.95, 0.8, 0.97, 1.02, 1.01, 1.08, 1.13, 0.98, 1.25, 1.18, 1.21, 1.03, 1.12, 1.31, 1.28], "yAxisIndex": 1, "lineStyle": {"color": "#FFAE19", "width": 2}, "itemStyle": {"color": "#FFAE19"}, "symbol": "circle", "symbolSize": 4}]});
+
+
+window.addEventListener('resize', function() {
+
+    c_chart_266214836.resize();
+
+    c_chart_258713316.resize();
+
+    c_chart_698084617.resize();
+
+    c_chart_274189373.resize();
+
+    c_chart_662528503.resize();
+
+    c_chart_692392318.resize();
+
+
+});
+</script>
+<script>(function(){var _h=0,_t;function m(){var b=document.body;if(!b)return 0;return Math.max(b.scrollHeight,b.offsetHeight,Math.ceil(b.getBoundingClientRect().height))}function s(){var h=m();if(h>0&&h!==_h){_h=h;window.parent.postMessage({type:"iframe-resize",height:h},"*")}}function d(){clearTimeout(_t);_t=setTimeout(s,150)}if(document.readyState==="complete")s();else window.addEventListener("load",s);window.addEventListener("resize",d);if(typeof ResizeObserver!=="undefined"){var ro=new ResizeObserver(d);ro.observe(document.documentElement);if(document.body)ro.observe(document.body)}})();</script><style id="__adata_wm_style__">.__adata_wm__{position:fixed;inset:0;pointer-events:none;z-index:2147483647;background-repeat:repeat;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='160'><text x='50%' y='50%' fill='rgba(0,0,0,0.08)' font-size='14' font-family='-apple-system,Segoe UI,sans-serif' text-anchor='middle' transform='rotate(-25 120 80)'>sumiyaliu</text></svg>")}</style><div class="__adata_wm__" aria-hidden="true"></div></body>
+</html>
